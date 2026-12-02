@@ -1,6 +1,6 @@
 # pyDBMF: A Python Toolbox for Discriminative Boolean Matrix Factorization
 
-`pyDBMF` provides visualization and algorithmic tools to discover Boolean feature patterns that occur in a target dataset $\mathbf{A}$ more strongly than in a contrast dataset $\mathbf{F}$. Empirical solutions $\mathbf{B}$, $\mathbf{C}$ and $\mathbf{D}$ are found for the following discriminative Boolean matrix factorization problem :
+`pyDBMF` provides visualization and algorithmic tools to discover Boolean feature patterns that occur in a target dataset $\mathbf{A}$ more frequently than in a contrastive dataset $\mathbf{F}$, using the asymmetric discriminative-associative (ADASSO) algorithm [1]. Empirical solutions $\mathbf{B}$, $\mathbf{C}$ and $\mathbf{D}$ are found for the following discriminative Boolean matrix factorization (DBMF) problem :
 
 ```math
 \begin{aligned}
