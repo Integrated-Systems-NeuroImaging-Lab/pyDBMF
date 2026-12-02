@@ -88,7 +88,7 @@ Please cite the following paper for the ADASSO algorithm:
 
 If you find the toolbox useful, please cite the paper:
 
-> [2] W. Wang, S. Mai and L. Najafizadeh, "Systematic Analysis and Interactive Hyperparameter Tuning of ADASSO Algorithm with Applications to Spatiotemporal Discrimination of Neural Activity Across Cognitive Tasks," *60th Asilomar Conference on Signals, Systems, and Computers*, 2026.
+> [2] W. Wang, S. Mai and L. Najafizadeh, "Systematic Analysis and Interactive Hyperparameter Tuning of the ADASSO Algorithm with Applications to Spatiotemporal Discrimination of Neural Activity Across Cognitive Tasks," *60th Asilomar Conference on Signals, Systems, and Computers*, 2026.
 
 The original UCI Mushroom dataset is at 
 
