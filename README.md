@@ -70,7 +70,7 @@ F_reconstructed = (np.asarray(B) @ np.asarray(D)).astype(bool)
 
 For examples of real-world use cases of the GUI and its extensible visualization, exemplary Jupyter notebooks are provided:
 
-**Analyzing the TB-EEG Dataset**: Temporal Bisection-EEG (TB-EEG) is a self-collected 64-channel EEG dataset retrieved from 20 subjects performing temporal bisection tasks, in which temporal stimuli were presented through auditory and visual modalities to each subject to elicit judgments of whether the perceived stimulus duration is longer or shorter than a memorized anchor. The objective is to determine scalp activity patterns from the ERP that are specific to each sensory modality across subjects.
+**Analyzing the TB-EEG Dataset**: Temporal Bisection-EEG (TB-EEG) is a self-collected 64-channel EEG dataset retrieved from 20 subjects performing temporal bisection tasks, in which temporal stimuli were presented through auditory and visual modalities to each subject to elicit judgments of whether the perceived stimulus duration is closer to the longer or shorter memorized anchor. The objective is to determine scalp activity patterns from the ERP that are specific to each sensory modality across subjects.
 
 - [TB-EEG-Auditory vs. Visual](scripts/demo_eeg_aud-vis.ipynb): Finding auditory-specific patterns.
 - [TB-EEG-Visual vs. Auditory](scripts/demo_eeg_vis-aud.ipynb): Finding visual-specifc patterns.
